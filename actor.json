@@ -1,0 +1,9 @@
+{
+    "actorSpecification": 1,
+    "name": "facebook-reels-metadata-scraper",
+    "title": "Facebook Reels Metadata Scraper",
+    "description": "Scrape public Facebook Reels metadata including views, likes, comments, and publish time. Supports multiple pages and input limits.",
+    "version": "0.0.1",
+    "input": "./INPUT_SCHEMA.json",
+    "dockerfile": "./Dockerfile"
+}

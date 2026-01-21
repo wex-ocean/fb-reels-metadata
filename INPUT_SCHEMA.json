@@ -1,0 +1,49 @@
+{
+    "title": "Facebook Reels Metadata Scraper Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Start URLs",
+            "type": "array",
+            "description": "List of Facebook Page or Profile URLs to scrape reels from (e.g., https://www.facebook.com/MrBeast/reels).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://www.facebook.com/Meta/reels"
+                }
+            ]
+        },
+        "maxReels": {
+            "title": "Max Reels",
+            "type": "integer",
+            "description": "Maximum number of reels to scrape per page. 0 means unlimited.",
+            "default": 20,
+            "minimum": 0
+        },
+        "proxyConfiguration": {
+            "title": "Proxy configuration",
+            "type": "object",
+            "description": "Select proxies to be used by your crawler. Residential proxies are recommended for Facebook.",
+            "editor": "proxy",
+            "default": {
+                "useApifyProxy": true,
+                "apifyProxyGroups": [
+                    "RESIDENTIAL"
+                ]
+            }
+        },
+        "maxConcurrency": {
+            "title": "Max Concurrency",
+            "type": "integer",
+            "description": "Maximum number of pages processed in parallel.",
+            "default": 1,
+            "minimum": 1,
+            "maximum": 10
+        }
+    },
+    "required": [
+        "startUrls",
+        "proxyConfiguration"
+    ]
+}
